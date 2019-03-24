@@ -2,8 +2,8 @@
 > Scrapes all the followers from instagram pages and stores them in a csv file
 
 
-The scraper uses the awesome library [Instaloader](https://instaloader.github.io/) to get data from instagram.
-This doesn't use the instagram API because it is slow and has other limitations. Please don't run multiples instances of this scraper at same time from same device.
+_The scraper uses the awesome library [Instaloader](https://instaloader.github.io/) to get data from instagram._
+_This doesn't use the instagram API because it is slow and has other limitations. Please don't run multiples instances of this scraper at same time from same device._
 
 
 ![http://i.imgur.com/zH14BbO.png](http://i.imgur.com/zH14BbO.png)
@@ -14,8 +14,7 @@ This doesn't use the instagram API because it is slow and has other limitations.
 OS X & Linux:
 
 ```sh
-npm install my-crazy-module --save
-```
+1. git clone  https://github.com/nOOBIE-nOOBIE/Instagram-Follower-Scraper```
 
 Windows:
 
