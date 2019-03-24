@@ -40,7 +40,7 @@ python instabot.py <instagram username of the account whose followers you want t
 ![http://i.imgur.com/3jbxw3J.png](http://i.imgur.com/3jbxw3J.png)
 
 
-Find me 
-Email: [a.u.aua937@gmail.com](mail:a.u.aua937@gmail.com)
+Have Questions or Hire me!
+Email: [a.u.aua937@gmail.com](mailto:a.u.aua937@gmail.com)
 
-Upwork:[Link](https://www.upwork.com/o/profiles/users/_~0138a590d015bae20a/)
+Upwork:[Hire Me!](https://www.upwork.com/o/profiles/users/_~0138a590d015bae20a/)
