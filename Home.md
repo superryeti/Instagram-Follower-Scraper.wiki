@@ -13,16 +13,19 @@ _This doesn't use the instagram API because it is slow and has other limitations
 
 OS X & Linux:
 
-sh
+Open terminal
+
 1. ``` git clone  https://github.com/nOOBIE-nOOBIE/Instagram-Follower-Scraper```
 2. ``` cd Instagram-Follower-Scraper/ ```
 3. ``` pip install -r requirements.txt ```
 
 Windows:
 
-```sh
-edit autoexec.bat
-```
+Download python [here](https://www.python.org/downloads/)
+1. Download [https://github.com/nOOBIE-nOOBIE/Instagram-Follower-Scraper/archive/master.zip](https://github.com/nOOBIE-nOOBIE/Instagram-Follower-Scraper/archive/master.zip) ```
+2. ``` Extract to a folder```
+3. ``` Open cmd and navigate to the folder you just put the extractor on.```
+4. ``` pip install -r requirements.txt ```
 
 ## Usage example
 
