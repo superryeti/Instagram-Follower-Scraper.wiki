@@ -7,6 +7,7 @@ This doesn't use the instagram API because it is slow and has other limitations.
 
 
 ![http://i.imgur.com/zH14BbO.png](http://i.imgur.com/zH14BbO.png)
+![http://i.imgur.com/Gvqdgob.png](http://i.imgur.com/Gvqdgob.png)
 
 ## Installation
 
