@@ -34,5 +34,4 @@ python instabot.py <instagram username of the account whose followers you want t
 ```python instabot.py katyperry```
 ```python instabot.py kimkardashian```
 
-![http://i.imgur.com/4701rGk.png]
-  (http://imgur.com/4701rGkl.png[/img)
+![http://i.imgur.com/4701rGk.png](http://imgur.com/4701rGkl.png[/img)
