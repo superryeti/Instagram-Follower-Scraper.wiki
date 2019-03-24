@@ -6,7 +6,7 @@ The scraper uses the awesome library [Instaloader](https://instaloader.github.io
 This doesn't use the instagram API because it is slow and has other limitations. Please don't run multiples instances of this scraper at same time from same device.
 
 
-![http://i.imgur.com/zH14BbO.png](header.png)
+![http://i.imgur.com/zH14BbO.png](http://i.imgur.com/zH14BbO.png)
 
 ## Installation
 
