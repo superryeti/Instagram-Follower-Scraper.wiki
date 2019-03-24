@@ -13,8 +13,10 @@ _This doesn't use the instagram API because it is slow and has other limitations
 
 OS X & Linux:
 
-```sh
-1. git clone  https://github.com/nOOBIE-nOOBIE/Instagram-Follower-Scraper```
+sh
+1. ``` git clone  https://github.com/nOOBIE-nOOBIE/Instagram-Follower-Scraper```
+2. ``` cd Instagram-Follower-Scraper/ ```
+3. ``` pip install -r requirements.txt ```
 
 Windows:
 
